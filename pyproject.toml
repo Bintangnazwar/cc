@@ -1,0 +1,19 @@
+[project]
+name = "Kompas-News-Retrieval-System"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "bintangnazwar", email = "bintangnm403@gmail.com"},
+]
+dependencies = ["streamlit>=1.69.0", "pandas>=3.1.2", "scikit-learn>=1.10.0"]
+requires-python = ">=3.12"
+readme = "README.md"
+license = "MIT"
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true
